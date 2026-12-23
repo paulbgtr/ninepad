@@ -18,8 +18,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
+		(property "Value" "BlackPill_F411"
+			(at 0 -29.718 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:BlackPill_F411"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
