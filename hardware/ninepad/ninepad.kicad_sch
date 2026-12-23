@@ -373,8 +373,8 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "BlackPill_F411"
+				(at 0 -29.718 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -383,7 +383,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "ninepad:BlackPill_F411"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1838,7 +1838,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:SW_Hotswap_Kailh_MX_1.00u"
 			(at 129.54 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1918,7 +1918,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:SW_Hotswap_Kailh_MX_1.00u"
 			(at 165.1 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -1998,7 +1998,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 83.82 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2100,7 +2100,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:SW_Hotswap_Kailh_MX_1.00u"
 			(at 92.71 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2259,7 +2259,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 156.21 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2361,7 +2361,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:SW_Hotswap_Kailh_MX_1.00u"
 			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2441,7 +2441,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 120.65 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2613,8 +2613,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 203.2 85.09 0)
+		(property "Value" "BlackPill_F411"
+			(at 203.2 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2623,7 +2623,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:BlackPill_F411"
 			(at 203.2 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2817,7 +2817,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 120.65 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2919,7 +2919,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 156.21 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3021,7 +3021,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 83.82 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3123,7 +3123,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 83.82 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3225,7 +3225,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 156.21 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3327,7 +3327,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:SW_Hotswap_Kailh_MX_1.00u"
 			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3407,7 +3407,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 120.65 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3589,7 +3589,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:SW_Hotswap_Kailh_MX_1.00u"
 			(at 129.54 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3669,7 +3669,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:SW_Hotswap_Kailh_MX_1.00u"
 			(at 165.1 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3749,7 +3749,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:SW_Hotswap_Kailh_MX_1.00u"
 			(at 92.71 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3829,7 +3829,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ninepad:SW_Hotswap_Kailh_MX_1.00u"
 			(at 129.54 102.87 0)
 			(hide yes)
 			(show_name no)

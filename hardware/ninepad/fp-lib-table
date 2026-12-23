@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ninepad") (type "KiCad") (uri "/Users/pbg/Documents/hardware-projects/ninepad/hardware/ninepad.pretty") (options "") (descr ""))
+)
